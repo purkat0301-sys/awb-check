@@ -1,0 +1,2 @@
+1650 generated AWB numbers: make and check agree; a flipped check digit is rejected
+worked example: serial 1234567 remainder 5 -> 232-12345675

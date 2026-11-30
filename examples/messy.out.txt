@@ -1,0 +1,4 @@
+4 number(s): 1 ok, 3 error(s)
+row 2: 232-12345676: bad-check (expected 5)
+row 3: 160-1234567: bad-length
+row 4: 16A-12345675: bad-format
